@@ -1,6 +1,16 @@
 ## Placas e Sensores
 _(Porque a decisão dos componentes, qual a ideia de utilização, quais placas seriam fabricadas)_
 
+
+|QuickRef|
+|:-------|
+| [Raspberry](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#raspberry)|
+| [Placas Fabricadas](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#placas-fabricadas)|
+| [Sensores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#sensores)|
+| [Fios](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#fios)|
+| [Bateria](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#bateria)|
+
+
 ### Raspberry
 _(Porque usar, problemas para usar, como contornar)_
 
