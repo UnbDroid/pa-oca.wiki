@@ -1,1 +1,18 @@
-_(WIP)_
+## Tomadas de Decisões
+_(Tipo de linguagem escolhido e motivos)_
+***
+|QuickRef|
+|:-------|
+| [PlataformIO] |
+| [Bibliotecas] |
+| [Testes] |
+| [Primeiro Desafio] |
+| [Segundo Desafio] |
+
+
+### PlataformIO
+_(Por que a decisão de usar o Vscode e a PlataformIO; Como instalar; Como usar os recursos e etc.)_
+
+### Bibliotecas
+_(Quais bibliotecas criadas; Motivo de criar bibliotecas próprias; Como )_
+
