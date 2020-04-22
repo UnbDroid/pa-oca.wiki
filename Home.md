@@ -3,3 +3,8 @@ Essa é a Wiki de documentação do robô utilizado na Competição Interna de 2
 Aqui é possível encontrar os elementos utilizados no projeto separados em áreas (Mecânica, Eletrônica e Programação)
 
 Também está documentado um pouco do modelo utilizado na preparação do projeto e no desenvolvimento do robô.
+
+
+|Mecânica|Eletrônica|Programação|Projeto|
+|--------|----------|-----------|-------|
+|<a href="https://github.com/UnbDroid/pa-oca/wiki/Mecânica" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoMec.png" alt="Mecânica" width="80" height="80" border="10" /></a>|<a href="https://github.com/UnbDroid/pa-oca/wiki/Eletrônica" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoEle.png" alt="Eletrônica" width="80" height="80" border="5" /></a>|&nbsp;<a href="https://github.com/UnbDroid/pa-oca/wiki/Programação" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoPro2.png" alt="Programação" width="90" height="90" border="5" /></a>|<a href="https://github.com/UnbDroid/pa-oca/wiki/Projeto" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoJet.png" alt="Programação" width="80" height="80" border="5" /></a>
