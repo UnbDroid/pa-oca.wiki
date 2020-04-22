@@ -4,10 +4,10 @@ _(Falar um pouco de como foi a ideia geral da estrutura, colcoar as imagens STL 
 
 |QuickRef|
 |:-------|
-| [Motores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#motores)|
-| [Acopladores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#acopladores)|
-| [Rodas](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#rodas)|
-| [Sensores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#sensores)|
+| [Motores](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#motores)|
+| [Acopladores](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#acopladores)|
+| [Rodas](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#rodas)|
+| [Sensores](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#sensores)|
 
 
 ### Motores
