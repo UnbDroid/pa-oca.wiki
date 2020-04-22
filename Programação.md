@@ -3,16 +3,19 @@ _(Tipo de linguagem escolhido e motivos)_
 ***
 |QuickRef|
 |:-------|
-| [PlataformIO](https://github.com/UnbDroid/pa-oca/wiki/Programação#plataformio) |
+| [PlatformIO](https://github.com/UnbDroid/pa-oca/wiki/Programação#platformio) |
 | [Bibliotecas](https://github.com/UnbDroid/pa-oca/wiki/Programação#bibliotecas) |
-| [Testes] |
+| [Testes de Componentes](https://github.com/UnbDroid/pa-oca/wiki/Programação#testes-de-componentes) |
 | [Primeiro Desafio] |
 | [Segundo Desafio] |
 
 
-### PlataformIO
-_(Por que a decisão de usar o Vscode e a PlataformIO; Como instalar; Como usar os recursos; problemas comum e etc.)_
+### PlatformIO
+_(Por que a decisão de usar o Vscode e a PlatformIO; Como instalar; Como usar os recursos; problemas e erros comuns e etc.)_
 
 ### Bibliotecas
-_(Quais bibliotecas criadas; Motivo de criar bibliotecas próprias; Como )_
+_(Quais bibliotecas criadas; Motivo de criar bibliotecas próprias; Maiores erros com a PlataformIO - se puder "linkar" com a secção PlatformIO e etc.)_
+
+### Testes de Componentes
+_(Quais foram os programas utilizados para testar cada componente SOZINH; maiores problemas encontrados - se possível "linkar" com cada componente em sua área na secção de problemas)_
 
