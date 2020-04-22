@@ -1,5 +1,5 @@
 ## Introdução:
-Essa é a Wiki de documentação do robô utilizado na Competição Interna de 2020 pela equipe Pa-Oca.
+Esta é a Wiki de documentação do robô utilizado na Competição Interna de 2020 pela equipe Pa-Oca.
 Aqui é possível encontrar os elementos utilizados no projeto separados em áreas (Mecânica, Eletrônica e Programação)
 
 Também está documentado um pouco do modelo utilizado na preparação do projeto e no desenvolvimento do robô.
@@ -8,8 +8,8 @@ Também está documentado um pouco do modelo utilizado na preparação do projet
 |Mecânica|Eletrônica|Programação|Projeto|
 |--------|----------|-----------|-------|
 |<a href="https://github.com/UnbDroid/pa-oca/wiki/Mecânica" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoMec.png" alt="Mecânica" width="80" height="80" border="10" /></a>|&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/UnbDroid/pa-oca/wiki/Eletrônica" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoEle.png" alt="Eletrônica" width="80" height="80" border="5" /></a>|&nbsp;<a href="https://github.com/UnbDroid/pa-oca/wiki/Programação" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoPro2.png" alt="Programação" width="90" height="90" border="5" /></a>|<a href="https://github.com/UnbDroid/pa-oca/wiki/Projeto" target="_blank"><img src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/IcoJet.png" alt="Programação" width="80" height="80" border="5" /></a>|
-|[Motores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#motores)| [Raspberry](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#raspberry)|
-|[Acopladores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#acopladores)| [Placas Fabricadas](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#placas-fabricadas)|
-|[Rodas](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#rodas)| [Sensores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#sensores)|
+|[Motores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#motores)| [Raspberry](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#raspberry)| [PlatformIO](https://github.com/UnbDroid/pa-oca/wiki/Programação#platformio)|
+|[Acopladores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#acopladores)| [Placas Fabricadas](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#placas-fabricadas)| [Bibliotecas](https://github.com/UnbDroid/pa-oca/wiki/Programação#bibliotecas)|
+|[Rodas](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#rodas)| [Sensores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#sensores)| [Testes de Componentes](https://github.com/UnbDroid/pa-oca/wiki/Programação#testes-de-componentes)|
 |[Sensores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#sensores)| [Fios](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#fios)|
 || [Bateria](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#bateria)|
