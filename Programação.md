@@ -4,7 +4,7 @@ _(Tipo de linguagem escolhido e motivos)_
 |QuickRef|
 |:-------|
 | [PlataformIO](https://github.com/UnbDroid/pa-oca/wiki/Programação#plataformio) |
-| [Bibliotecas] |
+| [Bibliotecas](https://github.com/UnbDroid/pa-oca/wiki/Programação#bibliotecas) |
 | [Testes] |
 | [Primeiro Desafio] |
 | [Segundo Desafio] |
