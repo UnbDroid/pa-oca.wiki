@@ -3,9 +3,9 @@ _(Divisão básica do tempo do projeto, quais as facilidades do método escolhid
 ***
 |QuickRef|
 |:-------|
-| [Trello](https://github.com/UnbDroid/pa-oca/wiki/Programação#trello) |
-| [Áreas](https://github.com/UnbDroid/pa-oca/wiki/Programação#áreas) |
-| [Considerações](https://github.com/UnbDroid/pa-oca/wiki/Programação#considerações) |
+| [Trello](https://github.com/UnbDroid/pa-oca/wiki/Projeto#trello) |
+| [Áreas](https://github.com/UnbDroid/pa-oca/wiki/Projeto#áreas) |
+| [Considerações](https://github.com/UnbDroid/pa-oca/wiki/Projeto#considerações) |
 
 
 ### Trello
