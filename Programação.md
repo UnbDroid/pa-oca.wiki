@@ -6,8 +6,8 @@ _(Tipo de linguagem escolhido e motivos)_
 | [PlatformIO](https://github.com/UnbDroid/pa-oca/wiki/Programação#platformio) |
 | [Bibliotecas](https://github.com/UnbDroid/pa-oca/wiki/Programação#bibliotecas) |
 | [Testes de Componentes](https://github.com/UnbDroid/pa-oca/wiki/Programação#testes-de-componentes) |
-| [Primeiro Desafio] |
-| [Segundo Desafio] |
+| [Primeiro Desafio] (https://github.com/UnbDroid/pa-oca/wiki/Programação#testes-de-componentes)|
+| [Segundo Desafio] (https://github.com/UnbDroid/pa-oca/wiki/Programação#testes-de-componentes)|
 
 
 ### PlatformIO
