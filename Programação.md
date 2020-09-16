@@ -19,5 +19,12 @@ _(Quais bibliotecas criadas; Motivo de criar bibliotecas próprias; Maiores erro
 ### Testes de Componentes
 _(Quais foram os programas utilizados para testar cada componente SOZINHO; maiores problemas encontrados - se possível "linkar" com cada componente em sua área de secção de problemas)_
 
+### Primeiro Desafio
+_(Código utilizado para passar da primeira parte do desafio que era: )_
+
+### Segundo Desafio
+
+ 
+
 
 
