@@ -8,6 +8,7 @@ _(Falar um pouco de como foi a ideia geral da estrutura, colcoar as imagens STL 
 | [Acopladores](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#acopladores)|
 | [Rodas](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#rodas)|
 | [Sensores](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#sensores)|
+| [Modelagem](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#modelagem)|
 
 
 ### Motores
@@ -22,3 +23,5 @@ _(Decisão das rodas, roda boba, problemas para afixar)_
 ### Sensores
 _(Porque as casinhas, os problemas no projeto)_
 
+### Modelagem
+_(Processo e programa utilizado, dicas)_
