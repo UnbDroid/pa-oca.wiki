@@ -12,6 +12,6 @@ Também está documentado um pouco do modelo utilizado na preparação do projet
 |[Acopladores](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#acopladores)| [Placas Fabricadas](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#placas-fabricadas)| [Bibliotecas](https://github.com/UnbDroid/pa-oca/wiki/Programação#bibliotecas)| [Áreas](https://github.com/UnbDroid/pa-oca/wiki/Projeto#áreas)
 |[Rodas](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#rodas)| [Sensores](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#sensores)| [Testes de Componentes](https://github.com/UnbDroid/pa-oca/wiki/Programação#testes-de-componentes)| [Considerações](https://github.com/UnbDroid/pa-oca/wiki/Projeto#considerações) 
 |[Sensores](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#sensores)| [Fios](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#fios)|
-||[Bateria](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#bateria)|
+|[Modelagem](https://github.com/UnbDroid/pa-oca/wiki/Mecânica#modelagem)|[Bateria](https://github.com/UnbDroid/pa-oca/wiki/Eletrônica#bateria)|
 
 
