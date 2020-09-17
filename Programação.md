@@ -20,13 +20,13 @@ _(Quais bibliotecas criadas; Motivo de criar bibliotecas próprias; Maiores erro
 _(Quais foram os programas utilizados para testar cada componente SOZINHO; maiores problemas encontrados - se possível "linkar" com cada componente em sua área de secção de problemas)_
 
 ### Primeiro Desafio
-_(Código utilizado para passar da primeira parte do desafio que era: 
+(Código utilizado para passar da primeira parte do desafio que era: 
 1) Passar pela encruzilhada que dependia das cores de faixas no chão para decidir qual caminho seguir;
 2) Passar por um gap;
 3) Passar por um zigue-zague;
 4) Desvio de objeto;
 
-Quais partes do código deram certo e o que não deveria ter feito)_
+Quais partes do código deram certo e o que não deveria ter feito)
 
 ### Segundo Desafio
 _(O código feito para o segundo desafio está incompleto para o foi proposto. Não chegamos a implementar nada para a Torre de Hanói, apenas implementamos a passagem do robô pelo vão, porém a implementação não teve sucesso)_
