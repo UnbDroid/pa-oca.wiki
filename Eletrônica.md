@@ -1,4 +1,10 @@
 ## Placas e Sensores
+<div>
+<div>Decidimos pela utilização de três placas fabricadas, uma feita para a alimentação de todos os componentes, uma apenas para o Arduíno e suas conexões e uma última para conectar o Driver dos motores. O uso de placas fabricadas permite tanto uma organização melhor dos fios e pontos de conexão quanto uma maior certeza na fixação dos fios em cada porta, principalmente ao se comparar com jumpers.
+</div><div><img align="right" src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Solidworks/12.jpg" alt="Placa de Controle" width="390" height="220" border="10" /> </div></div>
+<br>
+
+Além dessas PCBs e seus componentes respectivos, também preparamos uma outra estrutura que contém LEDs e chaves, quatro de cada, sendo possível ligar cada componente individualmente.
 _(Porque a decisão dos componentes, qual a ideia de utilização, quais placas seriam fabricadas)_
 
 
