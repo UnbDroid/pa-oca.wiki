@@ -25,6 +25,7 @@ _(Código utilizado para passar da primeira parte do desafio que era:
 2) Passar por um gap;
 3) Passar por um zigue-zague;
 4) Desvio de objeto;
+
 Quais partes do código deram certo e o que não deveria ter feito)_
 
 ### Segundo Desafio
