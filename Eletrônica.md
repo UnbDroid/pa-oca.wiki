@@ -31,11 +31,12 @@ Inicialmente pensávamos em fazer uma comunicação mais robusta entre ele e o A
 ### Placas fabricadas
 <div>
 <div><img align="right" src="https://raw.githubusercontent.com/UnbDroid/pa-oca/dev/Imagens/8.jpg" alt="Placa de Alimentação" width="295" height="220" border="10" /> </div>
-<div>Para a fabricação das Placas, seguimos o tutorial encontrado em (LINK). Foram encontrados poucos problemas na maior parte das placas, .
+<div>Para a fabricação das Placas, seguimos o tutorial encontrado em (LINK). Foram encontrados poucos problemas na maior parte das placas, com apenas algumas correções de descontinuidade consertadas com solda. Para a placa do drive, também engrossamos as trilhas que levam ao motor, para compensar as maiores correntes. <br>
+No geral, o método adotado deu bastante trabalho, sendo um processo bem longo. Mas com paciência, se provou ter uma boa confiabilidade.
 </div>
 </div>
 <br>
-_(O que enfrentamos, qual método de fabricação, taxa de sucesso, problemas finais e tentativas de solução)_
+Um problema enfrentado que deve ser melhor observado em projetos futuros foi a altura dos componentes escolhidos para as placas, que por pouco não interferiu com o resto do projeto, e o espaçamento entre os componentes, que acabaram ficando extremamente próximos uns dos outros.
 
 ### Sensores
 _(Porque trocamos de LDR pra IR, problemas com os outros sensores, o que deu certo)_
